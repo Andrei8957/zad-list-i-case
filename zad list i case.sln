@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "zad list i case", "zad list i case\zad list i case.csproj", "{12E12611-76CF-497C-BA21-2E6B260BA075}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{12E12611-76CF-497C-BA21-2E6B260BA075}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{12E12611-76CF-497C-BA21-2E6B260BA075}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{12E12611-76CF-497C-BA21-2E6B260BA075}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{12E12611-76CF-497C-BA21-2E6B260BA075}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {83412BDB-6660-42E5-8EDE-10D1C2AB4BB9}
+	EndGlobalSection
+EndGlobal
